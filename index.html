@@ -3,242 +3,664 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Brief, Already Running</title>
+<title>Romain Bouguedoura · Founder of Arc Labs · AI portfolio</title>
+<meta name="description" content="Founder of Arc Labs, an AI consultancy in Perth, Western Australia. I set up AI inside working businesses and train the people who use it. Set the dial to the role you are hiring for and see the proof.">
+<meta property="og:title" content="Romain Bouguedoura · AI that gets used">
+<meta property="og:description" content="Founder of Arc Labs, Perth. Set the dial to the role you are hiring for and see the proof: three tools in use at Perth businesses.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://romain-portfolio-gules.vercel.app/">
+<meta property="og:image" content="https://romain-portfolio-gules.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  /* Layout: one column, screenshots as large as the column, a caption under each */
-  --bg:#FFFFFF; --ink:#16171B; --muted:#62656D; --line:#ECECEF;
-  --pink:#FFC6D3; --green:#7ED996; --green-ink:#14532D;
-  --sans:'Inter','Helvetica Neue',Arial,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  /* Arc Labs brand. Layout: an instrument first, the proof second.
+     Hero left: who he is, read in 30 seconds. Hero right: a gauge the reader sets to the role they are hiring for.
+     Below: three builds drawn as step-by-step flows, each beside one real screen. One light theme, by choice. */
+  --paper:#FFFFFF; --wash:#FAFAFA; --ink:#0A0A0A; --ink2:#3A3A3A; --ink3:#5C5C5C; --line:#E6E6E6;
+  --pink:#FFC6D3; --pinkbg:#FFF0F3; --pinkink:#C4466B;
+  --panel:#0A0A0A; --panel-line:#2C2C2C; --panel-mute:#A6A6A6;
+  --display:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
   color-scheme:light;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
-img,video{max-width:100%;display:block}
-a:focus-visible,button:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-h1,h2{font-weight:800;letter-spacing:-0.035em;line-height:1.04;text-wrap:balance}
-h1{font-size:clamp(44px,7.5vw,88px)}
-h2{font-size:clamp(32px,4.8vw,54px)}
-.hl{background:var(--pink);color:#16171B;padding:0 .12em;border-radius:.12em}
-.eyebrow{font-family:var(--mono);font-size:13px;color:var(--muted)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--display);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dt,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.lbl{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+h2{font-size:clamp(30px,4.2vw,50px);line-height:1.04;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+em.hl{font-style:normal;white-space:nowrap;background:linear-gradient(transparent 70%,var(--pink) 70%,var(--pink) 94%,transparent 94%)}
+:focus-visible{outline:3px solid var(--pinkink);outline-offset:3px;border-radius:6px}
 
-.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 0;font-size:14px;color:var(--muted)}
-.logo{display:flex;align-items:center;gap:9px;font-weight:700;color:var(--ink);font-size:16px}
-.logo i{width:24px;height:24px;border-radius:7px;background:var(--pink);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:800;color:#16171B}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;border:1.5px solid transparent;font:600 17px/1 var(--display);text-decoration:none;white-space:nowrap;transition:transform .15s,background .2s,color .2s}
+.btn:active{transform:scale(.98)}
+.btn .ar{transition:transform .2s}
+.btn:hover .ar{transform:translate(2px,-2px)}
+.b1{background:var(--ink);color:#fff}
+.b1:hover{background:#2A2A2A}
+.b2{border-color:var(--ink);background:var(--paper);color:var(--ink)}
+.b2:hover{background:var(--pink)}
+.b3{background:#fff;color:var(--ink)}
+.b3:hover{background:var(--pink)}
+.b4{border-color:#fff;background:transparent;color:#fff}
+.b4:hover{background:#fff;color:var(--ink)}
 
-.hero{padding:64px 0 24px;display:flex;flex-direction:column;gap:22px}
-.lead{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:620px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--pink);color:#16171B}
-.res{font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;background:var(--green);color:var(--green-ink)}
+/* top bar */
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:19px;letter-spacing:-.02em;text-decoration:none}
+.brand i{width:11px;height:11px;border-radius:50%;background:var(--pink)}
+.clock b{font-weight:500;color:var(--ink)}
 
-section{padding:88px 0 0;display:flex;flex-direction:column;gap:22px}
-.case-head{display:flex;flex-direction:column;gap:14px;max-width:820px}
-.case-head p{font-size:18px;color:var(--muted)}
-.foryou{font-size:17px;max-width:820px;border-left:4px solid var(--pink);padding:2px 0 2px 16px}
-.foryou b{font-weight:700}
+/* hero */
+.hero{padding:52px 0 76px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:56px;align-items:center}
+.who{display:grid;gap:6px}
+.who b{font-size:26px;font-weight:800;letter-spacing:-.025em;line-height:1.1}
+h1{font-size:clamp(50px,7.4vw,100px);line-height:.96;letter-spacing:-.045em;font-weight:800;margin-top:26px}
+.lead{font-size:clamp(18px,1.75vw,21px);line-height:1.45;color:var(--ink2);margin-top:24px;max-width:33em}
+.plate{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.45fr) minmax(0,.9fr);gap:16px;margin-top:30px}
+.plate div{border-top:3px solid var(--ink);padding-top:10px;display:grid;gap:3px;align-content:start}
+.plate dt{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.plate dd{font-size:17px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.reach{margin-top:14px;font:400 14px/1.6 var(--mono);color:var(--ink3)}
+.reach a{color:var(--ink);white-space:nowrap;text-underline-offset:3px;text-decoration-color:var(--pink);text-decoration-thickness:2px}
 
-.shots{display:flex;flex-direction:column;gap:44px;margin-top:18px}
-figure{display:flex;flex-direction:column;gap:12px}
-.shot{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#F6F6F8;cursor:zoom-in;box-shadow:0 24px 48px -32px rgba(22,23,27,.35)}
-.shot img{width:100%;height:auto}
-.narrow{max-width:640px;width:100%;margin:0 auto}
-figcaption{display:grid;grid-template-columns:36px 1fr;gap:2px 10px;font-size:16px;color:var(--muted)}
-figcaption .k{font-family:var(--mono);font-size:13px;color:#16171B;background:var(--pink);border-radius:6px;text-align:center;height:24px;line-height:24px}
-figcaption b{color:var(--ink);font-weight:700}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
-.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.phones .shot{border-radius:22px}
-.video{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;width:100%}
-.btns{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;background:var(--ink);color:var(--bg)}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+/* the instrument */
+.panel{background:var(--panel);color:#fff;border-radius:28px;padding:26px 26px 22px;display:grid;gap:14px}
+.panel .lbl{color:var(--panel-mute)}
+.ask{font-size:24px;font-weight:800;letter-spacing:-.025em;line-height:1.1;margin-top:-8px}
+.gauge{position:relative;margin-top:2px;-webkit-user-select:none;user-select:none}
+.gauge svg{display:block;width:100%;height:auto;overflow:hidden;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
+.axis{position:absolute;top:2px;font:500 10px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#8C8C8C}
+.axis.l{left:0}
+.axis.r{right:0}
+.g-tick{stroke:#fff;stroke-opacity:.34}
+.stop line{stroke:#6E6E6E;stroke-width:2.5;stroke-linecap:round;transition:stroke .25s}
+.stop text{font:500 15px var(--mono);fill:#8C8C8C;transition:fill .25s}
+.stop.on line{stroke:var(--pink)}
+.stop.on text{fill:var(--pink)}
+.hit{fill:transparent;cursor:grab}
+.gauge svg.drag .hit{cursor:grabbing}
+.gauge svg:has(.hit[data-role="enablement"]:hover) .stop[data-role="enablement"]:not(.on) text,
+.gauge svg:has(.hit[data-role="consultant"]:hover) .stop[data-role="consultant"]:not(.on) text,
+.gauge svg:has(.hit[data-role="forward-deployed"]:hover) .stop[data-role="forward-deployed"]:not(.on) text,
+.gauge svg:has(.hit[data-role="developer"]:hover) .stop[data-role="developer"]:not(.on) text{fill:#fff}
+.gauge svg:has(.hit[data-role="enablement"]:hover) .stop[data-role="enablement"]:not(.on) line,
+.gauge svg:has(.hit[data-role="consultant"]:hover) .stop[data-role="consultant"]:not(.on) line,
+.gauge svg:has(.hit[data-role="forward-deployed"]:hover) .stop[data-role="forward-deployed"]:not(.on) line,
+.gauge svg:has(.hit[data-role="developer"]:hover) .stop[data-role="developer"]:not(.on) line{stroke:#fff}
+.needle{transform:rotate(15deg);transition:transform .85s cubic-bezier(.3,1.45,.45,1)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:-4px}
+.tab{appearance:none;border:1.5px solid var(--panel-line);background:transparent;color:#D6D6D6;border-radius:14px;padding:9px 6px 10px;min-height:62px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;text-align:center;font-size:14px;font-weight:600;line-height:1.15;transition:background .2s,color .2s,border-color .2s}
+.tab .n{font:500 11px/1 var(--mono);color:#8C8C8C}
+.tab:hover{border-color:#fff;color:#fff}
+.tab[aria-selected="true"]{background:#fff;border-color:#fff;color:var(--ink)}
+.tab[aria-selected="true"] .n{color:var(--pinkink)}
+.tab:focus-visible,.jump:focus-visible{outline-color:var(--pink)}
+.panes{display:grid;border-top:1px solid var(--panel-line);padding-top:16px;margin-top:4px}
+.pane{grid-area:1/1;display:grid;gap:12px;align-content:start;transition:opacity .25s}
+.pane[hidden]{display:grid;visibility:hidden;opacity:0}
+.pane h3{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.pane dl{display:grid;gap:10px}
+.pane .row{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px}
+.pane dt{font:500 11px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--pink);padding-top:2px}
+.pane dd{font-size:15.5px;line-height:1.45;color:#EDEDED}
+.jump{justify-self:start;appearance:none;background:transparent;border:1.5px solid #fff;color:#fff;border-radius:999px;min-height:42px;padding:0 18px;font-size:15px;font-weight:600;display:inline-flex;align-items:center;gap:8px;margin-top:2px;transition:background .2s,color .2s}
+.jump:hover{background:#fff;color:var(--ink)}
+.off{font:400 12px/1.5 var(--mono);color:#8C8C8C}
 
-.badge{font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;background:#16171B;color:#fff}
-.safe{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 32px;margin-top:8px}
-.safe b{display:block;font-size:18px;margin-bottom:6px;padding-top:12px;border-top:3px solid var(--pink)}
-.safe p{color:var(--muted);font-size:16px}
-@media (max-width:760px){.safe{grid-template-columns:1fr}}
-.map{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:8px}
-.map a{background:var(--bg);padding:18px 20px;display:grid;grid-template-columns:30px 1fr;gap:2px 10px;text-decoration:none;color:var(--ink)}
-.map a:hover{background:#FFF5F7}
-.map .k{grid-row:span 3;font-family:var(--mono);font-size:13px;background:var(--pink);color:#16171B;border-radius:6px;height:24px;line-height:24px;text-align:center}
-.map b{font-size:16px}
-.map span:not(.k){font-size:14px;color:var(--muted)}
-.map i{font-style:normal;font-size:13px;font-weight:600;margin-top:4px}
-@media (max-width:760px){.map{grid-template-columns:1fr}}
-footer{margin-top:110px;padding:36px 0 56px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;font-size:15px;color:var(--muted)}
-footer b{color:var(--ink)}
-footer a{color:var(--ink)}
+/* proof */
+.proof{background:var(--wash);border-top:1px solid var(--line);padding:88px 0 96px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
+.sec-head h2{margin-top:12px}
+.sub{font-size:19px;color:var(--ink2);margin-top:14px;max-width:34em}
+.legend{display:flex;flex-wrap:wrap;gap:10px 20px;font:500 12px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--ink2)}
+.legend li{display:inline-flex;align-items:center;gap:8px}
+.node{flex:none;display:inline-block;width:14px;height:14px;border:2px solid var(--ink);border-radius:50%;background:var(--paper)}
+.app .node{border-radius:3px;background:var(--ink)}
+.ai .node{border-radius:2px;background:var(--ink);transform:rotate(45deg) scale(.86)}
+.ok .node{width:20px;height:20px;border:0;background:var(--pink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.6 6.4l2.3 2.3 4.6-5' fill='none' stroke='%230A0A0A' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.builds{display:grid;gap:20px;margin-top:40px}
+.build{background:var(--paper);border:1.5px solid var(--line);border-radius:24px;padding:34px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:44px;align-items:start;scroll-margin-top:16px;transition:border-color .3s,box-shadow .3s}
+.build.flash{border-color:var(--ink);box-shadow:0 0 0 6px var(--pink)}
+.b-head{display:grid;gap:10px}
+.build h3{font-size:clamp(23px,2.3vw,28px);font-weight:800;letter-spacing:-.025em;line-height:1.12;text-wrap:balance}
+.tags{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:8px;font:500 12px/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1.5px solid var(--ink);border-radius:999px;padding:6px 11px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--pinkink)}
+.match{font:500 12px/1.25 var(--mono);letter-spacing:.05em;text-transform:uppercase;background:var(--pink);border-radius:14px;padding:6px 11px}
+.before{font-size:16.5px;color:var(--ink2);margin-top:4px}
+.before b{color:var(--ink);font-weight:700}
+.flow{margin-top:20px;display:grid}
+.flow li{position:relative;display:grid;grid-template-columns:20px minmax(0,1fr);gap:14px;padding:8px 0}
+.flow li::before{content:"";position:absolute;left:9px;top:0;bottom:0;width:2px;background:var(--line)}
+.flow li:first-child::before{top:17px}
+.flow li:last-child::before{bottom:auto;height:22px}
+.flow .node{position:relative;z-index:1;justify-self:center;margin-top:2px}
+.flow .ok .node{margin-top:6px}
+.flow .tx{display:grid;gap:1px;justify-items:start}
+.flow .w{font:500 11px/1.5 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.flow .d{font-size:16.5px;font-weight:600;line-height:1.3;letter-spacing:-.005em}
+.flow .ok .tx{background:var(--pink);border-radius:12px;padding:8px 14px 9px}
+.flow .ok .w{color:var(--ink)}
+.b-shot{display:grid;gap:12px}
+.shot{appearance:none;display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#F4F4F4;cursor:zoom-in;box-shadow:0 22px 44px -30px rgba(10,10,10,.4);transition:transform .2s,box-shadow .2s}
+.shot:hover{transform:translateY(-2px);box-shadow:0 28px 50px -30px rgba(10,10,10,.5)}
+.shot img{width:100%;aspect-ratio:7/3;object-fit:cover}
+.b-shot figcaption{display:grid;gap:4px;font-size:15.5px;color:var(--ink2)}
+.facts{display:flex;flex-wrap:wrap;gap:8px}
+.facts li{font:500 11.5px/1 var(--mono);letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--line);background:var(--wash);border-radius:999px;padding:7px 10px;color:var(--ink2)}
+.also{font-size:15.5px;color:var(--ink2);border-left:3px solid var(--pink);padding-left:12px}
+.also a{color:var(--ink);font-weight:700;text-underline-offset:3px}
 
-dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto}
-dialog::backdrop{background:rgba(14,14,17,.88)}
-dialog img{max-width:96vw;max-height:84vh;width:auto;height:auto;border-radius:12px;background:#fff}
-dialog p{color:#F2F2F4;font-size:15px;margin-top:12px;text-align:center}
-dialog button{position:fixed;top:16px;right:16px;background:var(--pink);color:#16171B;border:0;border-radius:999px;padding:8px 16px;font:600 14px var(--sans);cursor:pointer}
+/* method */
+.method{padding:96px 0}
+.method h2{margin-top:12px}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin-top:44px;counter-reset:r}
+.rules li{border-top:3px solid var(--ink);padding-top:14px;counter-increment:r;display:grid;gap:8px;align-content:start}
+.rules li::before{content:"0" counter(r);font:500 12px/1 var(--mono);color:var(--pinkink)}
+.rules h3{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.rules p{font-size:16.5px;color:var(--ink2)}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 28px;margin-top:48px;padding:22px 26px;background:var(--pinkbg);border-radius:20px}
+.kit dt{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--pinkink)}
+.kit dd{font-size:17px;font-weight:700;margin-top:4px}
 
-@media (max-width:760px){
-  .pair{grid-template-columns:1fr}
-  .phones{grid-template-columns:1fr 1fr}
+/* next step */
+.cta{padding:0 0 88px}
+.band{background:var(--ink);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px;align-items:center}
+.band .lbl{color:#BDBDBD}
+.band h2{margin-top:12px}
+.say{color:#CFCFCF;font-size:19px;margin-top:16px;max-width:30em}
+.band .reach{color:#BDBDBD}
+.band .reach a{color:#fff}
+.band ul{display:grid;gap:12px;font-size:18px}
+.band li{display:flex;gap:10px}
+.band li::before{content:"\2713";color:var(--pink);font-weight:800}
+footer{border-top:1px solid var(--line);padding:28px 0 44px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:14px;color:var(--ink3)}
+
+/* enlarged screen */
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto;overflow:visible}
+dialog::backdrop{background:rgba(10,10,10,.92)}
+.lb-scroll{max-width:96vw;overflow:auto;border-radius:12px;background:#fff;-webkit-overflow-scrolling:touch}
+.lb-scroll img{max-width:96vw;max-height:80vh;width:auto;height:auto}
+dialog p{color:#F2F2F2;font-size:15px;margin-top:12px;text-align:center}
+dialog .lb-hint{display:none;font:500 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:#BDBDBD;margin-top:8px}
+dialog button{position:fixed;top:16px;right:16px;background:var(--pink);color:var(--ink);border:0;border-radius:999px;padding:10px 18px;font:600 14px var(--display)}
+
+@media (max-width:1020px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:44px}
+  .gauge{width:100%;max-width:520px;justify-self:center}
+  .build{grid-template-columns:minmax(0,1fr);gap:28px}
+  .band{grid-template-columns:minmax(0,1fr);padding:40px}
 }
-@media (max-width:480px){
-  .wrap{padding:0 16px}
-  section{padding-top:64px}
-  .phones{gap:14px}
-  .bar span:last-child{display:none}
+/* one column, wide enough: the gauge sits beside the answer */
+@media (min-width:860px) and (max-width:1020px){
+  .panel{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);grid-template-rows:repeat(5,auto) 1fr;column-gap:28px;align-items:start}
+  .panel>.lbl,.panel>.ask,.panel>.gauge,.panel>.tabs,.panel>.off{grid-column:1}
+  .panel>.panes{grid-column:2;grid-row:1/span 6;align-self:stretch;border-top:0;padding-top:0;margin-top:0;border-left:1px solid var(--panel-line);padding-left:28px}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tab{flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;min-height:48px;padding:0 14px;text-align:left;font-size:15px}
+  .pane .row{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media (max-width:760px){
+  .lb-scroll img{max-width:none;max-height:none;width:780px}
+  dialog .lb-hint{display:block}
+}
+@media (max-width:720px){
+  .rules{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  body{font-size:16.5px}
+  .wrap{padding:0 20px}
+  .hero{padding:34px 0 56px}
+  .who b{font-size:23px}
+  .plate{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .plate div:nth-child(2){grid-column:1/-1;grid-row:2}
+  .ctas .btn{flex:1 1 100%}
+  .panel{padding:22px 18px 18px;border-radius:22px}
+  .ask{font-size:22px}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tab{flex-direction:row;align-items:center;justify-content:flex-start;gap:10px;min-height:48px;padding:0 14px;text-align:left;font-size:15px}
+  .pane .row{grid-template-columns:minmax(0,1fr);gap:2px}
+  .proof{padding:64px 0 72px}
+  .build{padding:22px 18px;border-radius:20px}
+  .method{padding:64px 0}
+  .rules,.kit{grid-template-columns:minmax(0,1fr)}
+  .cta{padding-bottom:64px}
+  .band{padding:30px 22px;border-radius:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important;animation:none!important}
 }
 </style>
 </head>
 <body>
-<div class="wrap">
 
-<div class="bar">
-  <span class="logo">Romain Bouguedoura</span>
-  <span>Perth, WA · available full-time</span>
-</div>
-
-<header class="hero">
-  <h1>Your brief, <span class="hl">already running.</span></h1>
-  <p class="lead">For the AI Orchestrator role. Four tools I built and run for WA businesses facing the problems in your brief. Real screens, client names and prices hidden.</p>
-  <div class="map">
-    <a href="#quotes"><span class="k">1</span><b>Proposal in under 24 h</b><span>from Podio history, without the owner</span><i>Quotes ↓</i></a>
-    <a href="#data"><span class="k">2</span><b>ESdat data to draft report</b><span>CSV and lab PDF in, limits checked</span><i>Reports ↓</i></a>
-    <a href="#sites"><span class="k">3</span><b>Offline field capture</b><span>scientists on remote sites, sync later</span><i>Field ↓</i></a>
-    <a href="#safe"><span class="k">4</span><b>Safe compliance wording</b><span>AI drafts, the scientist signs</span><i>Safety ↓</i></a>
-    <a href="#me"><span class="k">5</span><b>Owner's sales approach</b><span>calls recorded with consent, turned into a playbook</span><i>How ↓</i></a>
-    <a href="#ncr"><span class="k">6</span><b>Reuse across the group</b><span>geotech and paper businesses</span><i>Scale ↓</i></a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://arc-labs.com.au" target="_blank" rel="noopener"><i></i>Arc Labs</a>
+    <p class="lbl clock">Perth time <b id="clock">UTC+8</b></p>
   </div>
 </header>
 
-<!-- THE GATE -->
-<section id="quotes">
-  <div class="case-head">
-    <p class="eyebrow">01 · Quotes · mining hydraulics workshop, ~100 staff</p>
-    <h2>A 3-day quote, now done in hours.</h2>
-    <p>A technical, multi-step, compliant workflow built on hundreds of specs, tested with the team and proven live. The video follows one cylinder through the workshop. It is technical on purpose: watch the pattern, field data in, priced quote out.</p>
-  </div>
-  <div class="chips"><span class="res">3 days → hours</span><span class="res">~48 users</span><span class="res">Works offline</span></div>
-  <p class="foryou"><b>For you:</b> past Podio proposals become the price book. A new enquiry gets a first proposal in under 24 hours, without waiting for the owner. Swap cylinder specs for exposure limits and the same flow drafts the report; a scientist signs.</p>
+<main>
 
-  <figure><video class="video" src="gate.mp4" poster="img/gate-poster.jpg" controls playsinline preload="metadata"></video><figcaption><span class="k">▶</span><span><b>Press play.</b> 2½ minutes, subtitled, no sound needed.</span></figcaption></figure>
-</section>
-
-<!-- NCR -->
-<section id="ncr">
-  <div class="case-head">
-    <p class="eyebrow">02 · Quality · same workshop group</p>
-    <h2>Non-conformance reports, now in two departments.</h2>
-    <p>Defects and rework used to be verbal or on paper. Now they are raised on the floor with photos and closed by a validator. It became a daily tool, and the client asked me to roll it out to a second department.</p>
-  </div>
-  <div class="chips"><span class="res">Used daily</span><span class="res">2 departments</span><span class="res">Audit-ready history</span></div>
-  <p class="foryou"><b>For you:</b> sampling deviations, site incidents and corrective actions, raised in the field and closed by a reviewer. Built once, then copied to the geotech and paper businesses with their own setup.</p>
-
-  <div class="shots">
-    <div class="pair">
-      <figure><button class="shot" data-cap="Department one."><img src="img/ncr-eps.jpg" alt="Raise an NCR, first department selected" width="1600" height="850" loading="lazy"></button><figcaption><span class="k">1</span><span><b>Department one.</b> Pick the job in a tap.</span></figcaption></figure>
-      <figure><button class="shot" data-cap="Department two, added at the client's request."><img src="img/ncr-hh.jpg" alt="Raise an NCR, second department selected" width="1600" height="865" loading="lazy"></button><figcaption><span class="k">2</span><span><b>Department two.</b> Added on request, its own setup.</span></figcaption></figure>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="who"><b>Romain Bouguedoura</b><span class="lbl">Founder of Arc Labs · AI consultancy for Perth trade and industrial businesses</span></p>
+      <h1>AI that<br><em class="hl">gets used.</em></h1>
+      <p class="lead">I set up AI inside working businesses and train the people who use it. Tools I built are in use at a Perth hydraulics workshop, an electrical contractor and a bike shop.</p>
+      <dl class="plate">
+        <div><dt>Based</dt><dd>Perth, WA</dd></div>
+        <div><dt>Open to</dt><dd>Contract or part-time, 2 to 4 days a week</dd></div>
+        <div><dt>From</dt><dd>January 2027</dd></div>
+      </dl>
+      <div class="ctas">
+        <button class="btn b1" type="button" data-copy="romain@arc-labs.com.au">Copy email</button>
+        <a class="btn b2" href="https://arc-labs.com.au" target="_blank" rel="noopener">arc-labs.com.au <span class="ar" aria-hidden="true">↗</span></a>
+      </div>
+      <p class="reach"><a href="mailto:romain@arc-labs.com.au">romain@arc-labs.com.au</a> · <a href="tel:+61401701704">0401 701 704</a></p>
     </div>
-    <figure><button class="shot" data-cap="Photos of the defect and what was done straight away."><img src="img/ncr-action.jpg" alt="Photos and immediate action step" width="1600" height="866" loading="lazy"></button><figcaption><span class="k">3</span><span><b>Proof and action on the spot.</b> Work stopped, part quarantined, customer notified.</span></figcaption></figure>
+
+    <aside class="panel" aria-label="Match by role">
+      <p class="lbl">Set the dial · drag or tap</p>
+      <h2 class="ask">What are you hiring for?</h2>
+      <div class="gauge">
+        <span class="axis l" aria-hidden="true">People</span>
+        <span class="axis r" aria-hidden="true">Code</span>
+        <svg viewBox="0 0 400 196" role="img" aria-label="Gauge with four stops, from people work on the left to code work on the right. The needle points at the role selected below.">
+          <circle cx="200" cy="256" r="190" fill="#FFC6D3"/>
+          <path d="M40.94 196A170 170 0 0 1 359.06 196" fill="none" stroke="#0A0A0A" stroke-opacity=".13" stroke-width="1.5"/>
+          <path class="g-tick" d="M11.12 187.25A201 201 0 0 1 388.88 187.25" fill="none" stroke-width="7" stroke-dasharray="1.4 16.141" stroke-dashoffset="0.7"/>
+          <g class="stop" data-role="enablement"><line x1="49.86" y1="130.01" x2="37.6" y2="119.73"/><text x="25.3" y="109.4" text-anchor="middle" dominant-baseline="central">1</text></g>
+          <g class="stop" data-role="consultant"><line x1="149.27" y1="66.68" x2="145.13" y2="51.22"/><text x="141" y="35.8" text-anchor="middle" dominant-baseline="central">2</text></g>
+          <g class="stop on" data-role="forward-deployed"><line x1="250.73" y1="66.68" x2="254.87" y2="51.22"/><text x="259" y="35.8" text-anchor="middle" dominant-baseline="central">3</text></g>
+          <g class="stop" data-role="developer"><line x1="350.14" y1="130.01" x2="362.4" y2="119.73"/><text x="374.7" y="109.4" text-anchor="middle" dominant-baseline="central">4</text></g>
+          <g transform="translate(200 256)"><g class="needle" id="needle"><polygon points="-3.6,-30 3.6,-30 1.1,-186 -1.1,-186" fill="#0A0A0A"/></g></g>
+          <rect class="hit" data-role="enablement" x="0" y="0" width="100" height="196"/>
+          <rect class="hit" data-role="consultant" x="100" y="0" width="100" height="196"/>
+          <rect class="hit" data-role="forward-deployed" x="200" y="0" width="100" height="196"/>
+          <rect class="hit" data-role="developer" x="300" y="0" width="100" height="196"/>
+        </svg>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Role you are hiring for">
+        <button class="tab" type="button" role="tab" id="tab-enablement" aria-controls="pane-enablement" aria-selected="false" tabindex="-1" data-role="enablement"><span class="n">1</span>AI enablement</button>
+        <button class="tab" type="button" role="tab" id="tab-consultant" aria-controls="pane-consultant" aria-selected="false" tabindex="-1" data-role="consultant"><span class="n">2</span>AI consultant</button>
+        <button class="tab" type="button" role="tab" id="tab-forward-deployed" aria-controls="pane-forward-deployed" aria-selected="true" tabindex="0" data-role="forward-deployed"><span class="n">3</span>Forward deployed</button>
+        <button class="tab" type="button" role="tab" id="tab-developer" aria-controls="pane-developer" aria-selected="false" tabindex="-1" data-role="developer"><span class="n">4</span>AI developer</button>
+      </div>
+      <div class="panes">
+        <div class="pane" role="tabpanel" id="pane-enablement" aria-labelledby="tab-enablement" hidden>
+          <h3>AI enablement and adoption</h3>
+          <dl>
+            <div class="row"><dt>Your problem</dt><dd>The licences are paid for. A few keen people use them. Everyone else works the way they always have.</dd></div>
+            <div class="row"><dt>What I've done</dt><dd>Put a workshop's repair process on a shared iPad. Fitters record their checks and readings on it every day. I built it with them and trained the team.</dd></div>
+            <div class="row"><dt>How I'd start</dt><dd>One team, and the task they like least. Fix it on their own work, with them in the room. Then the next team.</dd></div>
+          </dl>
+          <button class="jump" type="button" data-target="build-1">Proof: 01 Hydraulics workshop <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="pane" role="tabpanel" id="pane-consultant" aria-labelledby="tab-consultant" hidden>
+          <h3>AI consultant, from plan to delivery</h3>
+          <dl>
+            <div class="row"><dt>Your problem</dt><dd>Everyone agrees the business should use AI. Nobody can say where it pays back first.</dd></div>
+            <div class="row"><dt>What I've done</dt><dd>Founded Arc Labs to answer that for Perth trade and industrial businesses. I find where the hours go, rank the fixes by what they cost, set up the first one and keep it running.</dd></div>
+            <div class="row"><dt>How I'd start</dt><dd>Half an hour with the people who run the work. Then a short plan: what to fix, in what order, and what each fix is worth.</dd></div>
+          </dl>
+          <button class="jump" type="button" data-target="build-2">Proof: 02 Electrical contractor <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="pane" role="tabpanel" id="pane-forward-deployed" aria-labelledby="tab-forward-deployed">
+          <h3>Forward deployed engineer / AI orchestrator</h3>
+          <dl>
+            <div class="row"><dt>Your problem</dt><dd>The product works in the demo. It stalls when it meets the customer's real process and real staff.</dd></div>
+            <div class="row"><dt>What I've done</dt><dd>I build inside the client's business. At the hydraulics workshop that meant working with the workshop manager, a sandbox trial with the fitters, then going live.</dd></div>
+            <div class="row"><dt>How I'd start</dt><dd>First week on site, watching the job get done. A working first version in their hands early, then fix what they push back on.</dd></div>
+          </dl>
+          <button class="jump" type="button" data-target="build-1">Proof: 01 Hydraulics workshop <span aria-hidden="true">↓</span></button>
+        </div>
+        <div class="pane" role="tabpanel" id="pane-developer" aria-labelledby="tab-developer" hidden>
+          <h3>AI developer, building with coding agents</h3>
+          <dl>
+            <div class="row"><dt>Your problem</dt><dd>Coding agents write code fast. Someone still has to decide what gets built and check what comes out.</dd></div>
+            <div class="row"><dt>What I've done</dt><dd>Built all three tools below with AI coding agents: spec first, small tested slices, a sandbox before production. One passed Shopify's review and is a public app.</dd></div>
+            <div class="row"><dt>How I'd start</dt><dd>Read the spec, or write the one that's missing. Ship one small slice end to end before anything bigger.</dd></div>
+          </dl>
+          <button class="jump" type="button" data-target="build-3">Proof: 03 Bike shop <span aria-hidden="true">↓</span></button>
+        </div>
+      </div>
+      <p class="off">Off this dial: model training and ML research.</p>
+    </aside>
   </div>
 </section>
 
-<!-- MINI H3E -->
-<section id="sites">
-  <div class="case-head">
-    <p class="eyebrow">03 · Field teams · electrical contractor, 8 sites</p>
-    <h2>Site orders, without a phone call.</h2>
-    <p>Leading hands order materials from their phone. The office approves and orders. Everyone sees where it is, and items are checked in on site.</p>
-  </div>
-  <div class="chips"><span class="res">~15 h a week back for the owner</span><span class="res">8 sites, one screen</span></div>
-  <p class="foryou"><b>For you:</b> scientists sampling on remote sites with no signal. Capture on a phone or tablet, sync later, a timestamped chain of custody, and one view of every project.</p>
-
-  <div class="shots">
-    <div class="phones">
-      <figure><button class="shot" data-cap="Pick-up today."><img src="img/mini-m-pickup.jpg" alt="Phone pick-up today banner" width="455" height="891" loading="lazy"></button><figcaption><span class="k">1</span><span><b>Site home.</b> What needs doing today.</span></figcaption></figure>
-      <figure><button class="shot" data-cap="Order from the catalogue."><img src="img/mini-m-order.jpg" alt="Phone catalogue" width="457" height="883" loading="lazy"></button><figcaption><span class="k">2</span><span><b>Order</b> from the catalogue.</span></figcaption></figure>
-      <figure><button class="shot" data-cap="Track it live."><img src="img/mini-m-status.jpg" alt="Phone order status and history" width="452" height="890" loading="lazy"></button><figcaption><span class="k">3</span><span><b>Track</b> it live.</span></figcaption></figure>
-      <figure><button class="shot" data-cap="All in. The office knows."><img src="img/mini-m-done.jpg" alt="Delivered confirmation" width="451" height="961" loading="lazy"></button><figcaption><span class="k">4</span><span><b>Check in.</b> The office knows.</span></figcaption></figure>
+<section class="proof">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="lbl">Proof</p>
+        <h2>Running, <em class="hl">not pitched.</em></h2>
+        <p class="sub">Three tools I built in 2026, each in use at a Perth business. The screens are real. Client names are left out.</p>
+      </div>
+      <ul class="legend" aria-label="Key to the steps">
+        <li><i class="node"></i>Person</li>
+        <li class="app"><i class="node"></i>App</li>
+        <li class="ai"><i class="node"></i>AI</li>
+        <li class="ok"><i class="node"></i>A person signs off</li>
+      </ul>
     </div>
-    <figure><button class="shot" data-cap="Office home: what needs review today, across every site."><img src="img/mini-admin-home.jpg" alt="Office home showing one order to review" width="1260" height="710" loading="lazy"></button><figcaption><span class="k">5</span><span><b>Office home.</b> One glance: what needs review, what to chase.</span></figcaption></figure>
-    <figure><button class="shot" data-cap="Approve, order, notify. Every step timestamped."><img src="img/mini-approve.jpg" alt="Office order page with approve and timeline" width="1260" height="850" loading="lazy"></button><figcaption><span class="k">6</span><span><b>Office side.</b> Approve, order, notify. Every step timestamped.</span></figcaption></figure>
-    <figure><button class="shot" data-cap="Every job running, on one screen."><img src="img/mini-sites.jpg" alt="Eight running jobs" width="1260" height="740" loading="lazy"></button><figcaption><span class="k">7</span><span><b>The owner's control tower.</b> Every site, on one screen.</span></figcaption></figure>
+
+    <div class="builds">
+
+      <article class="build" id="build-1">
+        <div>
+          <div class="b-head">
+            <p class="lbl">01 · Hydraulics workshop, Perth</p>
+            <h3>Cylinder repair, from strip-down to quote</h3>
+            <p class="tags"><span class="status"><i></i>In daily use</span><span class="match" data-build="build-1">Closest proof · Forward deployed</span></p>
+            <p class="before"><b>Before:</b> quotes relied on a few people, and rework was tracked on paper or by word of mouth.</p>
+          </div>
+          <ol class="flow" aria-label="How one job moves through the tool">
+            <li><i class="node"></i><div class="tx"><span class="w">Workshop</span><span class="d">Books the cylinder in</span></div></li>
+            <li><i class="node"></i><div class="tx"><span class="w">Fitter, on a shared iPad</span><span class="d">Strips, checks and measures, with a photo for every check</span></div></li>
+            <li class="app"><i class="node"></i><div class="tx"><span class="w">App</span><span class="d">Flags any reading out of limit as it's typed</span></div></li>
+            <li class="ai"><i class="node"></i><div class="tx"><span class="w">AI</span><span class="d">Prepares the report, the quote and the email</span></div></li>
+            <li class="ok"><i class="node"></i><div class="tx"><span class="w">Quoter signs off</span><span class="d">Checks it, then sends it</span></div></li>
+          </ol>
+        </div>
+        <figure class="b-shot">
+          <button class="shot" type="button" data-cap="A reading typed on the workshop screen. It is under the limit, so it turns red straight away."><img src="img/workshop-reading.jpg" width="1025" height="440" alt="App screen: a cylinder reading of 4380 mm entered on a number pad and marked 12 under the limit in red."></button>
+          <figcaption><span class="lbl">Real screen · select to enlarge</span>A reading typed on the workshop screen. It is under the limit, so it turns red straight away.</figcaption>
+          <ul class="facts"><li>Works offline</li><li>Every action signed by name</li><li>Prices from the workshop's own price book</li></ul>
+          <p class="also">On the same iPads: a rework log. Fitters raise an issue with photos and a reviewer closes it.</p>
+        </figure>
+      </article>
+
+      <article class="build" id="build-2">
+        <div>
+          <div class="b-head">
+            <p class="lbl">02 · Electrical contractor, Perth</p>
+            <h3>Site orders without the phone calls</h3>
+            <p class="tags"><span class="status"><i></i>In daily use</span><span class="match" data-build="build-2" hidden>Closest proof</span></p>
+            <p class="before"><b>Before:</b> orders came in by phone and text. Wrong materials turned up and jobs stalled.</p>
+          </div>
+          <ol class="flow" aria-label="How one order moves through the tool">
+            <li><i class="node"></i><div class="tx"><span class="w">Site crew</span><span class="d">Orders materials from a phone, on site</span></div></li>
+            <li class="ok"><i class="node"></i><div class="tx"><span class="w">Office signs off</span><span class="d">Approves the order. Only the office sees prices.</span></div></li>
+            <li class="app"><i class="node"></i><div class="tx"><span class="w">App</span><span class="d">Sends it to procurement</span></div></li>
+            <li class="app"><i class="node"></i><div class="tx"><span class="w">App</span><span class="d">Shows everyone where it is: ordered, ready, delivered</span></div></li>
+            <li><i class="node"></i><div class="tx"><span class="w">Site crew</span><span class="d">Checks the delivery in. The office knows.</span></div></li>
+          </ol>
+        </div>
+        <figure class="b-shot">
+          <button class="shot" type="button" data-cap="The office view of one order: approved, sent to procurement, each step timestamped."><img src="img/site-order-office.jpg" width="1260" height="540" alt="App screen: a site order marked approved and sent to procurement, beside a timeline of each step."></button>
+          <figcaption><span class="lbl">Real screen · select to enlarge</span>The office view of one order: approved, sent to procurement, each step timestamped.</figcaption>
+          <ul class="facts"><li>Each step timestamped</li><li>Every job on one screen</li></ul>
+        </figure>
+      </article>
+
+      <article class="build" id="build-3">
+        <div>
+          <div class="b-head">
+            <p class="lbl">03 · Bike shop, Perth</p>
+            <h3>Supplier invoices, straight into stock</h3>
+            <p class="tags"><span class="status"><i></i>In use · public Shopify app</span><span class="match" data-build="build-3" hidden>Closest proof</span></p>
+            <p class="before"><b>Before:</b> every supplier invoice was retyped by hand into stock.</p>
+          </div>
+          <ol class="flow" aria-label="How one invoice moves through the tool">
+            <li><i class="node"></i><div class="tx"><span class="w">Shop staff</span><span class="d">Drop in a supplier invoice, PDF or photo</span></div></li>
+            <li class="ai"><i class="node"></i><div class="tx"><span class="w">AI</span><span class="d">Reads every line</span></div></li>
+            <li class="app"><i class="node"></i><div class="tx"><span class="w">App</span><span class="d">Matches each line to a product</span></div></li>
+            <li class="ok"><i class="node"></i><div class="tx"><span class="w">Shop staff sign off</span><span class="d">Review it. Anything unclear waits for a person.</span></div></li>
+            <li class="app"><i class="node"></i><div class="tx"><span class="w">App</span><span class="d">Updates stock and costs in Shopify</span></div></li>
+          </ol>
+        </div>
+        <figure class="b-shot">
+          <button class="shot" type="button" data-cap="Where it starts: drop in the supplier's invoice and every line is read for review."><img src="img/invoice-drop.jpg" width="1400" height="600" alt="App screen: a new purchase order page that asks for a supplier invoice PDF to be dropped in."></button>
+          <figcaption><span class="lbl">Real screen · select to enlarge</span>Where it starts: drop in the supplier's invoice and every line is read for review.</figcaption>
+          <ul class="facts"><li>Runs inside Shopify admin</li><li>Listed since July 2026</li></ul>
+          <p class="also">Now a public app: <a href="https://apps.shopify.com/pitstop" target="_blank" rel="noopener">PitStop on the Shopify App Store ↗</a></p>
+        </figure>
+      </article>
+
+    </div>
   </div>
 </section>
 
-<!-- PITSTOP -->
-<section id="data">
-  <div class="case-head">
-    <p class="eyebrow">04 · Data and reports · bike shop, North Perth</p>
-    <h2>~25 hours a week of retyping, gone.</h2>
-    <p>Supplier invoices are read automatically and pushed to stock. Reports come out in a click: sales, margin, payments, BAS, Excel export. Built for one shop, now a public Shopify app.</p>
-  </div>
-  <div class="chips"><span class="res">~25 h a week saved</span><span class="badge">✓ Approved by Shopify · listed on the App Store</span></div>
-  <p class="foryou"><b>For you:</b> ESdat CSVs and lab PDFs in, results checked against the limits, a draft report out in minutes for the scientist to review. Any other report from the same data.</p>
-
-  <div class="shots">
-    <figure><button class="shot" data-cap="Drop the supplier PDF. The app reads every line for you to check."><img src="img/pit-drop.jpg" alt="Drop a PDF invoice here" width="1400" height="600" loading="lazy"></button><figcaption><span class="k">1</span><span><b>The key: drop the PDF.</b> Every line read for you. You just check.</span></figcaption></figure>
-    <figure><button class="shot" data-cap="Invoices read and pushed to stock. Unclear ones wait for a person."><img src="img/pit-pos.jpg" alt="Purchase orders with statuses" width="1600" height="857" loading="lazy"></button><figcaption><span class="k">2</span><span><b>Invoices in, stock updated.</b> Anything unclear waits for a person.</span></figcaption></figure>
-    <figure><button class="shot" data-cap="Sales, payments and BAS reports, one click to Excel."><img src="img/pit-sales.jpg" alt="Sales report with Excel export" width="1600" height="848" loading="lazy"></button><figcaption><span class="k">3</span><span><b>Any report, one click.</b> Sales, payments, BAS, straight to Excel.</span></figcaption></figure>
-  </div>
-  <div class="btns">
-    <a class="btn" href="https://www.youtube.com/watch?v=ncB-Flik0gw&amp;t=20s" target="_blank" rel="noopener">▶ Click to watch the PitStop video</a>
-    <a class="btn ghost" href="https://apps.shopify.com/pitstop" target="_blank" rel="noopener">Shopify App Store</a>
+<section class="method">
+  <div class="wrap">
+    <p class="lbl">Method</p>
+    <h2>Six rules, <em class="hl">every job.</em></h2>
+    <ol class="rules">
+      <li><h3>Business before tech</h3><p>Sales and business background. Work is ranked by the hours and dollars it gives back.</p></li>
+      <li><h3>Start where the work happens</h3><p>I sit with the people doing the job and find the task that wastes the most time.</p></li>
+      <li><h3>The two-minute test</h3><p>It isn't finished until the newest person on the team can use it in two minutes.</p></li>
+      <li><h3>Their tools, their words</h3><p>It runs inside what the team already uses. A new system has to earn its place.</p></li>
+      <li><h3>A person signs off</h3><p>AI drafts. A person checks and sends. Prices and results come from the client's own records.</p></li>
+      <li><h3>Timed before and after</h3><p>The job is timed before the tool goes in, and again once it's running.</p></li>
+    </ol>
+    <dl class="kit">
+      <div><dt>Builds with</dt><dd>Claude · Claude Code · GitHub · Vercel</dd></div>
+      <div><dt>Fits into</dt><dd>Xero · MYOB · Shopify · Gmail · Outlook</dd></div>
+    </dl>
   </div>
 </section>
 
-<section id="safe">
-  <div class="case-head">
-    <p class="eyebrow">05 · Why it's safe</p>
-    <h2>Your data stays yours.</h2>
-  </div>
-  <div class="safe">
-    <div><b>Only the right people get in.</b><p>Everyone has their own login, and each person sees only what their job needs.</p></div>
-    <div><b>Nothing goes out without a person.</b><p>The app prepares reports, quotes and emails. A person checks and sends.</p></div>
-    <div><b>Every change is recorded.</b><p>Who did what, and when, on every job. Nothing quietly disappears.</p></div>
-    <div><b>Tested before it reaches the team.</b><p>New features are tried in a practice copy first, never on live work.</p></div>
-    <div><b>Backed up and stored in Australia.</b><p>Data is kept in secure, well-known cloud services, in your company's name.</p></div>
-    <div><b>Numbers come from your data.</b><p>AI helps with wording and sorting. Prices and results always come from your own records.</p></div>
+<section class="cta">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <p class="lbl">Next step</p>
+        <h2>Want to see one running?</h2>
+        <p class="say">Twenty minutes on a call. I open a demo copy and take one job from start to finish.</p>
+        <div class="ctas">
+          <button class="btn b3" type="button" data-copy="romain@arc-labs.com.au">Copy email</button>
+          <a class="btn b4" href="https://arc-labs.com.au" target="_blank" rel="noopener">arc-labs.com.au <span class="ar" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="reach"><a href="mailto:romain@arc-labs.com.au">romain@arc-labs.com.au</a> · <a href="tel:+61401701704">0401 701 704</a></p>
+      </div>
+      <ul>
+        <li>Perth, Western Australia</li>
+        <li>Contract or part-time, 2 to 4 days a week</li>
+        <li>From January 2027</li>
+      </ul>
+    </div>
   </div>
 </section>
 
-<section id="me">
-  <div class="case-head">
-    <p class="eyebrow">06 · Why me, full-time</p>
-    <h2>Field first, then the tool.</h2>
-  </div>
-  <div class="safe">
-    <div><b>I come from the field.</b><p>Carpenter and leading hand. I build for people in boots, so the team actually uses it.</p></div>
-    <div><b>Business before tech.</b><p>Business school and years in sales. I start from hours and dollars, and measure before and after.</p></div>
-    <div><b>I build and I ship.</b><p>Four tools live with real users. I listen to the owner, map the job, build, train the team, and keep it running.</p></div>
-  </div>
-  <p class="foryou"><b>The owner's sales approach:</b> with everyone's consent, calls are recorded, transcribed and turned into a step-by-step playbook the team can learn from. I already run my own meetings this way every day.</p>
-</section>
+</main>
 
 <footer>
-  <span><b>Romain Bouguedoura</b> · Perth, WA · available full-time</span>
-  <span>romain.htw@gmail.com</span>
+  <div class="wrap">
+    <span>Romain Bouguedoura · Founder, Arc Labs · Perth, Western Australia</span>
+    <span>Client names are kept off this page · Updated December 2026</span>
+  </div>
 </footer>
 
-</div>
-
-<dialog id="lb" aria-label="Enlarged screenshot">
+<dialog id="lb" aria-label="Enlarged screen">
   <button type="button" id="lbx">Close</button>
-  <img id="lbi" alt="">
+  <div class="lb-scroll" id="lbs"><img id="lbi" alt=""></div>
   <p id="lbc"></p>
+  <p class="lb-hint" aria-hidden="true">Drag sideways to see the whole screen</p>
 </dialog>
+
 <script>
 (function(){
-  var d=document.getElementById('lb'),i=document.getElementById('lbi'),c=document.getElementById('lbc');
-  document.querySelectorAll('.shot').forEach(function(b){
-    b.addEventListener('click',function(){var im=b.querySelector('img');i.src=im.src;i.alt=im.alt;c.textContent=b.getAttribute('data-cap')||'';if(d.showModal)d.showModal();});
+  var doc=document;
+  function $(s,r){return (r||doc).querySelector(s);}
+  function $$(s,r){return [].slice.call((r||doc).querySelectorAll(s));}
+  var reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  /* The dial: one role at a time. A link ending in #enablement, #consultant, #forward-deployed or #developer opens on that role. */
+  var ROLES={
+    'enablement':{deg:-50,proof:'build-1',name:'AI enablement'},
+    'consultant':{deg:-15,proof:'build-2',name:'AI consultant'},
+    'forward-deployed':{deg:15,proof:'build-1',name:'Forward deployed'},
+    'developer':{deg:50,proof:'build-3',name:'AI developer'}
+  };
+  var START='forward-deployed';
+  var needle=$('#needle'),tabs=$$('.tab'),panes=$$('.pane'),stops=$$('.stop'),matches=$$('.match');
+  var current=null;
+  function fromHash(){return (location.hash||'').replace(/^#/,'');}
+  function select(role,byUser,keepNeedle){
+    if(!ROLES[role])role=START;
+    current=role;
+    tabs.forEach(function(t){var on=t.getAttribute('data-role')===role;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;});
+    panes.forEach(function(p){p.hidden=(p.id!=='pane-'+role);});
+    stops.forEach(function(s){s.classList.toggle('on',s.getAttribute('data-role')===role);});
+    if(needle&&!keepNeedle)needle.style.transform='rotate('+ROLES[role].deg+'deg)';
+    matches.forEach(function(m){var on=m.getAttribute('data-build')===ROLES[role].proof;m.hidden=!on;if(on)m.textContent='Closest proof \u00b7 '+ROLES[role].name;});
+    if(byUser){try{location.replace('#'+role);}catch(e){}}
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){select(t.getAttribute('data-role'),true);});
+    t.addEventListener('keydown',function(e){
+      var n=null,k=e.key;
+      if(k==='ArrowRight'||k==='ArrowDown')n=(i+1)%tabs.length;
+      else if(k==='ArrowLeft'||k==='ArrowUp')n=(i-1+tabs.length)%tabs.length;
+      else if(k==='Home')n=0;
+      else if(k==='End')n=tabs.length-1;
+      if(n===null)return;
+      e.preventDefault();
+      select(tabs[n].getAttribute('data-role'),true);
+      tabs[n].focus();
+    });
   });
-  document.getElementById('lbx').addEventListener('click',function(){d.close();});
-  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+
+  /* The needle can be dragged, or the gauge tapped. It snaps to the nearest stop. */
+  var svg=$('.gauge svg'),drag=null;
+  function angleAt(e){
+    var r=svg.getBoundingClientRect();
+    if(!r.width||!r.height)return ROLES[current].deg;
+    var x=(e.clientX-r.left)/r.width*400,y=(e.clientY-r.top)/r.height*196;
+    return Math.max(-66,Math.min(66,Math.atan2(x-200,256-y)*180/Math.PI));
+  }
+  function nearest(a){
+    var best=START,gap=Infinity,k,d;
+    for(k in ROLES){d=Math.abs(ROLES[k].deg-a);if(d<gap){gap=d;best=k;}}
+    return best;
+  }
+  function finish(e,cancelled){
+    if(!drag||e.pointerId!==drag.id)return;
+    var moved=drag.moved;
+    drag=null;
+    svg.classList.remove('drag');
+    needle.style.transition='';
+    try{svg.releasePointerCapture(e.pointerId);}catch(err){}
+    if(cancelled)select(current,false);
+    else select(moved?current:nearest(angleAt(e)),true);
+  }
+  if(svg&&needle&&window.PointerEvent){
+    svg.addEventListener('pointerdown',function(e){
+      if(e.pointerType==='mouse'&&e.button!==0)return;
+      drag={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};
+      try{svg.setPointerCapture(e.pointerId);}catch(err){}
+    });
+    svg.addEventListener('pointermove',function(e){
+      if(!drag||e.pointerId!==drag.id)return;
+      if(e.pointerType==='mouse'&&e.buttons===0){finish(e,true);return;}
+      if(!drag.moved){
+        if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)<5)return;
+        drag.moved=true;
+        svg.classList.add('drag');
+        needle.style.transition='none';
+      }
+      var a=angleAt(e),k=nearest(a);
+      needle.style.transform='rotate('+a.toFixed(1)+'deg)';
+      if(k!==current)select(k,false,true);
+    });
+    svg.addEventListener('pointerup',function(e){finish(e,false);});
+    svg.addEventListener('pointercancel',function(e){finish(e,true);});
+  }else{
+    $$('.hit').forEach(function(h){h.addEventListener('click',function(){select(h.getAttribute('data-role'),true);});});
+  }
+  window.addEventListener('hashchange',function(){var h=fromHash();if(ROLES[h]&&h!==current)select(h,false);});
+
+  var first=ROLES[fromHash()]?fromHash():START;
+  select(first,false);
+  if(needle&&!reduce){
+    needle.style.transition='none';
+    needle.style.transform='rotate(-68deg)';
+    void needle.getBoundingClientRect();
+    setTimeout(function(){needle.style.transition='';needle.style.transform='rotate('+ROLES[current].deg+'deg)';},220);
+  }
+
+  /* Jump from the dial to the matching build */
+  $$('.jump').forEach(function(b){
+    b.addEventListener('click',function(){
+      var el=doc.getElementById(b.getAttribute('data-target'));
+      if(!el)return;
+      el.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+      el.classList.add('flash');
+      setTimeout(function(){el.classList.remove('flash');},1800);
+    });
+  });
+
+  /* Copy the email address */
+  $$('[data-copy]').forEach(function(b){
+    var label=b.textContent,text=b.getAttribute('data-copy'),timer=null;
+    function done(ok){
+      b.textContent=ok?'Copied':text;
+      clearTimeout(timer);
+      timer=setTimeout(function(){b.textContent=label;},ok?1600:5000);
+    }
+    function legacy(){
+      try{
+        var ta=doc.createElement('textarea');
+        ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.opacity='0';
+        doc.body.appendChild(ta);ta.select();
+        var ok=doc.execCommand('copy');
+        doc.body.removeChild(ta);
+        done(!!ok);
+      }catch(e){done(false);}
+    }
+    b.addEventListener('click',function(){
+      if(!b.style.minWidth)b.style.minWidth=b.offsetWidth+'px';
+      try{
+        if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(function(){done(true);},legacy);}
+        else legacy();
+      }catch(e){legacy();}
+    });
+  });
+
+  /* Perth time, for callers in other states */
+  var clock=$('#clock');
+  function tick(){
+    try{clock.textContent=new Intl.DateTimeFormat('en-AU',{timeZone:'Australia/Perth',hour:'numeric',minute:'2-digit',hour12:true}).format(new Date());}catch(e){}
+  }
+  if(clock){tick();setInterval(tick,30000);}
+
+  /* Enlarge a screen */
+  var lb=$('#lb'),lbi=$('#lbi'),lbc=$('#lbc'),lbx=$('#lbx'),lbs=$('#lbs');
+  $$('.shot').forEach(function(b){
+    b.addEventListener('click',function(){
+      var im=$('img',b);
+      if(!lb||!lb.showModal||!im)return;
+      lbi.src=im.currentSrc||im.src;lbi.alt=im.alt;
+      lbc.textContent=b.getAttribute('data-cap')||'';
+      lb.showModal();
+      if(lbs)lbs.scrollLeft=0;
+    });
+  });
+  if(lb){
+    if(lbx)lbx.addEventListener('click',function(){lb.close();});
+    lb.addEventListener('click',function(e){if(e.target===lb)lb.close();});
+  }
 })();
 </script>
 </body>
